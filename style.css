@@ -1,0 +1,43 @@
+body {
+    background-color: #d9e0d870;
+}
+
+input.form-control {
+    background-color: rgba(200, 200, 200, 0.4);
+    border-radius: 10px;
+    border: none;
+    padding: 10px 15px;
+}
+
+.btn {
+    margin-top: 20px;
+    border-radius: 20px;
+    opacity: 0.8;
+    padding: 8px 40px;
+}
+
+.result {
+    margin-top: 10px;
+    background-color: rgba(48, 138, 48, 0.2);
+    border-radius: 10px;
+    padding: 20px 20px;
+}
+
+form {
+    width: 70%;
+    margin: 0 auto;
+}
+
+.select {
+    appearance: none;
+    outline: none;
+    border: none;
+    padding: 10px 15px;
+    width: 100%;
+    background-color: rgba(200, 200, 200, 0.4);
+    border-radius: 10px;
+}
+
+.select:focus {
+    background-color: aliceblue;
+}

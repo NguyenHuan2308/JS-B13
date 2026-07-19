@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS-B13</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="container">
+        <div id="bai1" style="border-bottom: 3px solid  #ccc; padding-bottom: 50px;">
+            <h2 class="text-center mt-4">🏫 Quản lý tuyển sinh</h2>
+            <form class="mt-4">
+                <div class="row g-3">
+                    <div class="col-4">
+                        <input id="diemChuan" type="number" placeholder="Điểm chuẩn" class="col-4 number form-control">
+                    </div>
+                    <div class="col-4">
+                        <select id="khuVuc" class="select">
+                            <option value="">Chọn khu vực</option>
+                            <option value="2">A</option>
+                            <option value="1">B</option>
+                            <option value="0.5">C</option>
+                        </select>
+                    </div>
+                    <div class="col-4">
+                        <select id="doiTuong" class="select">
+                            <option value="">Chọn đối tượng</option>
+                            <option value="2.5">1</option>
+                            <option value="1.5">2</option>
+                            <option value="1">3</option>
+                        </select>
+                    </div>
+                    <div class="col-4">
+                        <input id="mon1" type="number" placeholder="Điểm môn thứ 1" class="col-4 number form-control">
+                    </div>
+                    <div class="col-4">
+                        <input id="mon2" type="number" placeholder="Điểm môn thứ 2" class="col-4 number form-control">
+                    </div>
+                    <div class="col-4">
+                        <input id="mon3" type="number" placeholder="Điểm môn thứ 3" class="col-4 number form-control">
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <button type="button" class="btn btn-primary">Kết quả</button>
+                </div>
+                <div class="result">👉<span></span>
+                </div>
+            </form>
+        </div>
+        <div id="bai2" class="mt-5">
+            <h2 class="text-center mt-4" >🔋 Tính tiền điện</h2>
+            <form class="mt-4">
+                <div class="row g-3">
+                    <div class="col-4">
+                        <input id="hoTen" type="text" placeholder="Nhập Họ tên" class="col-4 number form-control"
+                            autocomplete="off">
+                    </div>
+                    <div class="col-4">
+                        <input id="soKW" type="number" placeholder="Nhập số KW" class="col-4 number form-control">
+                    </div>
+                    <div class="mb-3">
+                        <button type="button" class="btn btn-primary">Tính tiền điện</button>
+                    </div>
+                    <div class="result">👉<span></span>
+                    </div>
+            </form>
+        </div>
+        <div id="bai3" class="mt-5" style="border-bottom: 3px solid  #ccc; padding-bottom: 50px;border-top: 3px solid #ccc;">
+            <h2 class="text-center mt-4">💰 Tính thuế thu nhập cá nhân</h2>
+            <form class="mt-4">
+                <div class="row g-3">
+                    <div class="col-4">
+                        <input id="hoTen" type="text" placeholder="Nhập Họ tên" class="col-4 number form-control"
+                            autocomplete="off">
+                    </div>
+                    <div class="col-4">
+                        <input id="thuNhap" type="number" placeholder="Tổng thu nhập năm"
+                            class="col-4 number form-control">
+                    </div>
+                    <div class="col-4">
+                        <input id="phuThuoc" type="number" placeholder="Số người phụ thuộc"
+                            class="col-4 number form-control">
+                    </div>
+                    <div class="mb-3">
+                        <button type="button" class="btn btn-primary">Tính tiền thuế</button>
+                    </div>
+                    <div class="result">👉<span></span>
+                    </div>
+            </form>
+        </div>
+    </div>
+
+    <div id="bai4" style="border-bottom: 3px solid  #ccc; padding-bottom: 50px;">
+        <h2 class="text-center mt-4">🕸️ Tính tiền cáp</h2>
+        <form class="mt-4">
+            <div class="row g-3">
+                <div class="col-4">
+                    <select id="loaiKhach" class="select">
+                        <option value="">Chọn loại khách hàng</option>
+                        <option value="dan">Nhà dân</option>
+                        <option value="doanhNghiep">Doanh nghiệp</option>
+                    </select>
+                </div>
+                <div class="col-4">
+                    <input id="maKhach" type="text" placeholder="Nhập mã khách hàng" class="col-4 number form-control" autocomplete="off">
+                </div>
+                <div class="col-4">
+                    <input id="kenh" type="number" placeholder="Số kênh cao cấp" class="col-4 number form-control">
+                </div>
+                <div class="col-4" id="wrapperSoKetNoi" style="display: none;">
+                    <input id="soKetNoi" type="number" placeholder="Số kết nối" class="form-control">
+                </div>
+            </div>
+            <div class="mb-3">
+                <button type="button" class="btn btn-primary">Tính tiền cáp</button>
+            </div>
+            <div class="result">👉<span></span>
+            </div>
+        </form>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
